@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 import { motion } from "framer-motion";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api";
+const API = process.env.API_URL || "http://localhost:5000/api";
 
 export default function Dashboard() {
   const [stats, setStats] = useState(null);

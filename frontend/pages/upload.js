@@ -6,7 +6,7 @@ import Layout from "../components/Layout";
 import FaceBox from "../components/FaceBox";
 import AttendanceTable from "../components/AttendanceTable";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api";
+const API = process.env.API_URL || "http://localhost:5000/api";
 
 export default function UploadPage() {
   const [imageFile, setImageFile] = useState(null);

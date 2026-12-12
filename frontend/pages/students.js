@@ -13,7 +13,7 @@ import {
 } from "react-icons/fi";
 import Layout from "../components/Layout";
 
-const API = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api";
+const API = process.env.API_URL || "http://localhost:5000/api";
 
 export default function StudentsPage() {
   const [students, setStudents] = useState([]);
